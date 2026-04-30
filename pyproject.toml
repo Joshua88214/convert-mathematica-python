@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "mathematica-to-python"
+version = "1.0.0"
+description = "Professional toolkit for converting Mathematica code to idiomatic Python"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Joshua", email = "" }]
+requires-python = ">=3.9"
+
+[project.urls]
+Homepage = "https://github.com/joshua88214/convert-mathematica-python"
+Issues = "https://github.com/joshua88214/convert-mathematica-python/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
